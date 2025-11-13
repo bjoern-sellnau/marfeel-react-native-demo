@@ -21,4 +21,12 @@ buildscript {
     }
 }
 
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://repositories.mrf.io/nexus/repository/mvn-marfeel-public/" }
+    }
+}
+
 apply plugin: "com.facebook.react.rootproject"
